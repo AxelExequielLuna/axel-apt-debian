@@ -2,19 +2,19 @@ Origin: Axel APT (Debian)
 Label: Axel APT (Debian)
 Suite: stable
 Codename: debian12
-Date: Fri, 04 Sep 2026 20:54:18 UTC
+Date: Sat, 05 Dec 2026 12:54:07 UTC
 Architectures: amd64
 Components: main
 Description: Axel's apps for Debian-based Mint (LMDE)
 MD5Sum:
- d575875341da69c589ce0c787cb26b6a 1000 main/binary-amd64/Packages
- c2281ed1e86a0b10ba9ba70746285797 637 main/binary-amd64/Packages.gz
+ 58c55b6819ef461e3b5e3466cf5a84e6 1000 main/binary-amd64/Packages
+ 389bac7b15ca36a7c7a5ab9b41112955 637 main/binary-amd64/Packages.gz
  06f0b678a8ae2877aab68567f8b44130 157 main/binary-amd64/Release
 SHA1:
- 65c3ceee67ca9ba1d432d93938c9a1d42eee0e26 1000 main/binary-amd64/Packages
- c6b11c61341d5e08021f37b01154cb784115a2a9 637 main/binary-amd64/Packages.gz
+ 82e65eec5089554a13ed85ef6eb0dbc3708ee488 1000 main/binary-amd64/Packages
+ f6c411739b1d3cc1f0b349089277b25a3b99da2b 637 main/binary-amd64/Packages.gz
  709dbbd03e47a81d1a9eb4ad8ad2df4a02d7b4cf 157 main/binary-amd64/Release
 SHA256:
- e9bd07fce71d284c8ca8d98c4f054c68a6dcb19a117d19cac27687e156c13d9f 1000 main/binary-amd64/Packages
- 354eb2cfcd4aefada91232d3740f06e2123e440ade8156c28f1b60bec55ac93f 637 main/binary-amd64/Packages.gz
+ ef4f904e114e5473f14ddcf09f4c28656bf45ac567efad7b51332b234d2c93d5 1000 main/binary-amd64/Packages
+ 807ce9b767ea9ef149fec617ee15a272b8fd37f18e6126194a9b11439e880333 637 main/binary-amd64/Packages.gz
  9fbd1f8758dbab18af6ed6fdb72aa5562d8e4292867544a3f8c4ad9f36b3e621 157 main/binary-amd64/Release
