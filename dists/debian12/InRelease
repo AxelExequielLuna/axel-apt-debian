@@ -5,26 +5,26 @@ Origin: Axel APT (Debian)
 Label: Axel APT (Debian)
 Suite: stable
 Codename: debian12
-Date: Mon, 07 Dec 2026 04:17:22 UTC
+Date: Mon, 07 Dec 2026 04:55:25 UTC
 Architectures: amd64
 Components: main
 Description: Axel's apps for Debian-based Mint (LMDE)
 MD5Sum:
- 821eab2d2d5b54484973e2668bb2311e 1000 main/binary-amd64/Packages
- d8170ee8e568036c66c6da23074b0e9f 636 main/binary-amd64/Packages.gz
+ 70ef8d6bcc6695f16c99e6756d15aa51 1000 main/binary-amd64/Packages
+ e8187b7a434b70d33f913c5a64234254 636 main/binary-amd64/Packages.gz
  06f0b678a8ae2877aab68567f8b44130 157 main/binary-amd64/Release
 SHA1:
- 23b77100e2d81d2baf3c6b344ad69ec062b420d3 1000 main/binary-amd64/Packages
- 45f81b3a1e52a6d3909bcbf5bb50368e0dc63a6b 636 main/binary-amd64/Packages.gz
+ a6c44a00fc51d9c977b68c1f1cefdf5be6d15901 1000 main/binary-amd64/Packages
+ 9a41fc60294ec43e44fef9fca2ffbeb8c8edbf50 636 main/binary-amd64/Packages.gz
  709dbbd03e47a81d1a9eb4ad8ad2df4a02d7b4cf 157 main/binary-amd64/Release
 SHA256:
- 757c6db0ddd10241bdb6233f60722572cdb8bcbf8925bf42a762f7d1c8b0ddc6 1000 main/binary-amd64/Packages
- 7a4a51d74ea3935a6104c2cc69d9ba0b11e37e60fe98f5f3e8380d27519bc1c8 636 main/binary-amd64/Packages.gz
+ 5ff53f8624a0c4b22f4fa503539dbb00483773d8f7a785008fd4af5331473473 1000 main/binary-amd64/Packages
+ 3bf1fb07d499ed37271173eea8b26ce9210b42d5263e6446bcb46e3d6d7d50f4 636 main/binary-amd64/Packages.gz
  9fbd1f8758dbab18af6ed6fdb72aa5562d8e4292867544a3f8c4ad9f36b3e621 157 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQHuT4kdybqvh+SC0XwKh+neD2j0gUCaxYzUgAKCRDwKh+neD2j
-0q5+AQD7OtECDfzKHAN8NhKeh9GGchA18TVobNyRR0RpzQS8+wD9FF9TEt4YI6Fc
-dyWIoSUZz6ohLztjQfnxI8acmtoxEg4=
-=7Wk8
+iHUEARYKAB0WIQQHuT4kdybqvh+SC0XwKh+neD2j0gUCaxY8PQAKCRDwKh+neD2j
+0m1CAP9bLeraAYg+C+3OCfWcqKyhGiRrUpPA/+BT9QKmeWRF5wEA/rVDnp+J0GJe
+jHqERe7ubP7eTfUaiv5KbQfXQWUz2w4=
+=JRgl
 -----END PGP SIGNATURE-----
