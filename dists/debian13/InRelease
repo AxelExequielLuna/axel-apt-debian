@@ -5,26 +5,26 @@ Origin: Axel APT (Debian)
 Label: Axel APT (Debian)
 Suite: stable
 Codename: debian13
-Date: Sun, 06 Dec 2026 16:50:44 UTC
+Date: Mon, 07 Dec 2026 04:17:58 UTC
 Architectures: amd64
 Components: main
 Description: Axel's apps for Debian-based Mint (LMDE)
 MD5Sum:
- c7ef4f9adebb505a328d3a30de734bea 1000 main/binary-amd64/Packages
- 528fc6ac2e55f952c9da4bd8fc557123 637 main/binary-amd64/Packages.gz
+ 2ca6003bc245d82501507453695ab708 1000 main/binary-amd64/Packages
+ 4e537032d214c30c3f78d7bdded0c325 633 main/binary-amd64/Packages.gz
  06f0b678a8ae2877aab68567f8b44130 157 main/binary-amd64/Release
 SHA1:
- ffca5b4a5ee50decc1abf61bc580377a723ee5c9 1000 main/binary-amd64/Packages
- b7b82e30cc173aeebebc427d36439b44524cb904 637 main/binary-amd64/Packages.gz
+ d9872208b4bfd0011667a1e5c355d43d5438dba4 1000 main/binary-amd64/Packages
+ 76d9d3e7ae4c50e52401f11feadabcb557634294 633 main/binary-amd64/Packages.gz
  709dbbd03e47a81d1a9eb4ad8ad2df4a02d7b4cf 157 main/binary-amd64/Release
 SHA256:
- 5679a075268b90182794f9c59ed982cb494ae3ccf19a69adf80298dc57133d82 1000 main/binary-amd64/Packages
- e86771f7a1df0dabeae8982e81826baa579a56154e80d102408fdf763deb75a7 637 main/binary-amd64/Packages.gz
+ 8fdf879a72a5cc98931c8e1ea4a204d2a3a6d244c499177bfe1aa110eb033bab 1000 main/binary-amd64/Packages
+ 5ff69344f513ae2ec2adaa9d525a9efd02a9731dd0f2971a5a6a24c6b8a425f3 633 main/binary-amd64/Packages.gz
  9fbd1f8758dbab18af6ed6fdb72aa5562d8e4292867544a3f8c4ad9f36b3e621 157 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQHuT4kdybqvh+SC0XwKh+neD2j0gUCaxWSZAAKCRDwKh+neD2j
-0sroAP46dcDqdNyvKO6MwvDhFNmbh4Hem/mDBN0HrxiYt+z9OwD+Ijjwf/XxrZM9
-QnL4tOL+NHqDds5L7up+JDx/jz0acAQ=
-=eFcS
+iHUEARYKAB0WIQQHuT4kdybqvh+SC0XwKh+neD2j0gUCaxYzdgAKCRDwKh+neD2j
+0lRbAQDLNVH/OO9+G8hXYIWP/MQ/+GVFsKoW6N8WXicG5FnJxQD+L3F7D4IQ6RF2
+EOYg5iAVgA/mnfzEHrJWnXd/9fbCUgA=
+=kQIM
 -----END PGP SIGNATURE-----
